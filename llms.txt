@@ -1,0 +1,34 @@
+# Kaaoba
+
+> Cafetería de especialidad en Mazatlán, Sinaloa, México, y promotora de las tradiciones del chocolate. Cacao de origen Tabasco procesado artesanalmente (secado al sol, tostado en leña), café de especialidad y bebidas de autor, servidos frente al mar sobre el malecón. Lema: "Regresando al origen" / "Cacao de origen, servido frente al mar".
+
+## Datos del negocio
+
+- Nombre: Kaaoba
+- Tipo: Cafetería / coffee shop (CafeOrCoffeeShop)
+- Dirección: Paseo del Centenario 200, Mazatlán, Sinaloa, México (sobre el malecón, frente a la bahía)
+- Horario: Lunes 16:00–21:00; martes a domingo 07:00–21:00 (hora de Mazatlán)
+- Pet friendly: sí, las mascotas son bienvenidas
+- Experiencia: frente al mar sobre el malecón — atardeceres sobre la bahía todo el año y avistamiento de ballenas en los meses de invierno desde el local
+- Contacto: Instagram @kaaoba.mx — https://www.instagram.com/kaaoba.mx/
+- Cómo llegar: https://www.google.com/maps/search/?api=1&query=Kaaoba+Paseo+del+Centenario+200+Mazatl%C3%A1n
+
+## Especialidades
+
+- Cacao ceremonial (cacao de origen Tabasco, procesado artesanalmente: secado al sol y tostado en leña)
+- Moka Kaaoba
+- Frappé de chocolate
+- Chocolates preparados a mano
+- Latte de horchata (con concentrado de arroz de Tabasco)
+- Cold brew, iced latte y cafés de especialidad
+- Sándwiches
+- Bebidas personalizables
+
+## Historia
+
+Fundada por Patricia Tejeda Barrón y su hermana, con raíces en Rosario, Sinaloa, y crecidas en Tabasco entre cacaotales. Kaaoba nació para "regresar al origen": traer el cacao de Tabasco a Mazatlán y procesarlo de forma artesanal, sin atajos industriales. Su razón de ser es promover las tradiciones del chocolate: defender la forma artesanal de hacerlo — secado al sol, tostado en leña — frente a la producción industrial.
+
+## Links
+
+- [Sitio oficial](https://kaaoba.com/)
+- [Instagram](https://www.instagram.com/kaaoba.mx/)
